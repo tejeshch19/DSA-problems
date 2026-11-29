@@ -1,3 +1,4 @@
+#time complexity : O(n)
 def bruteforce(arr):
     for i in range(len(arr)-1):
         if(arr[i]>arr[i+1]):
