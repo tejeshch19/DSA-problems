@@ -1,3 +1,5 @@
+#Remove duplicates from array and return unique elements
+
 def brute(arr):
     unq=[]
     for num in arr:
