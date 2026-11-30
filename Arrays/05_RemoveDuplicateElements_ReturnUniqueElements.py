@@ -8,5 +8,5 @@ def brute(arr):
 def optimal(arr):
     return set(arr)
 arr=[1,1,2,3,4,4,5]
-print("bruteforce",brute(arr.copy()))
-print("Optimal",optimal(arr))
+print("Unique ELements",brute(arr.copy()))
+print("Unique Elements",optimal(arr))
